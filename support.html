@@ -18,48 +18,64 @@
   </header>
   <main id="main" tabindex="-1">
     <article>
-      <header class="page-intro"><h1>Support</h1><p class="effective-date">Effective date: <time datetime="2026-10-03">October 3, 2026</time></p></header>
-      <p>NurseStamp saves personal time markers on Apple Watch and shows your timeline and shifts on iPhone. It requires iOS 18 or later and watchOS 11 or later. A paired iPhone is needed to install and set up the Watch app. No account or login is required.</p>
+      <header class="page-intro"><h1>Support</h1><p class="effective-date">Effective date: <time datetime="2026-12-28">December 28, 2026</time></p></header>
+        <p>NurseStamp saves the time of things that happen on a labor and delivery shift. Tap your Apple Watch to save a time, then look back at your times on iPhone. It needs an iPhone on iOS 18 or later and an Apple Watch on watchOS 11 or later. There's no account or sign-in.</p>
       <section><h2>Set up your Watch</h2>
         <ol>
           <li>Install NurseStamp on your iPhone.</li>
-          <li>Open the Watch app on iPhone and install NurseStamp on the paired Watch if needed.</li>
-          <li>Open NurseStamp on both devices.</li>
-          <li>Tap <strong>MED</strong>, <strong>MD</strong>, <strong>POSITION</strong>, <strong>PAIN</strong>, or <strong>CALL</strong> on Watch. Check that the app confirms the marker was saved.</li>
-          <li>Open <strong>Timeline</strong> on iPhone to review transferred markers.</li>
+          <li>Install it on your Watch too. In a TestFlight test version, open NurseStamp in TestFlight, tap Information, and install the Watch app. Otherwise use the Watch app on your iPhone.</li>
+          <li>Open NurseStamp on both.</li>
+          <li>Tap MED on the Watch. It confirms the time was saved.</li>
+          <li>Open Timeline on iPhone. The marker shows up there.</li>
         </ol>
-        <p>Markers saved on Watch transfer to iPhone automatically in the background when the paired devices can connect. You can save markers while your phone is away.</p>
+        <p>You can add the NurseStamp icon to your Watch face. Tapping it opens the app. It shows no marker data.</p>
       </section>
-      <section><h2>On your watch face</h2>
-        <p>Add the NurseStamp complication to a supported watch face. It can show your most recent marker category and the time since it. Tap it to open the capture screen.</p>
-        <p>Anyone who can see your watch face may see this information. The complication's information stays on the device.</p>
+      <section><h2>Save a time</h2>
+        <p>Swipe up on the Watch, or turn the Digital Crown, to move between pages.</p>
+        <ul>
+          <li>Capture: MED, MD, POSITION, PAIN and CALL.</li>
+          <li>Labor: ROM, COMPLETE and PUSHING.</li>
+          <li>Delivery: VACUUM, POP-OFF, BABY and PLACENTA.</li>
+          <li>Recovery: BABY VITALS. It saves the time, not the vital signs.</li>
+        </ul>
+        <p>The time saves as soon as you tap. You can add details later, such as AROM or SROM and the fluid. Siri works on the Watch for some markers: say "NurseStamp baby" or "NurseStamp labor ROM", then check that the time was saved.</p>
       </section>
-      <section><h2>Review or change a marker</h2>
-        <p>Open <strong>Recent</strong> on Watch or tap a marker in <strong>Timeline</strong> on iPhone. You can add an optional preset detail or delete a marker. Changing a detail keeps the original capture time. PAIN values are user-entered labels, not readings made by the app.</p>
+      <section><h2>Two patients</h2>
+        <p>Tap P1 or P2 at the top of the Watch to switch between two patients. The iPhone calls them Patient 1 and Patient 2. The labels are fixed, so you can't enter names or room numbers. If a marker has the wrong label, open it on either device and change it. The saved time stays the same.</p>
       </section>
-      <section><h2>A marker isn't on iPhone yet</h2>
+      <section><h2>Apgar and baby vitals reminders</h2>
+        <p>After you tap BABY, the Watch can buzz for the 1 and 5 minute Apgars. The first BABY of a delivery also starts a baby vitals reminder, due in 30 minutes unless you change it. Each BABY VITALS tap sets the next one. If you stop tapping, no more are set.</p>
+        <p>To change them on the Watch, open Recent, then Shift. You can choose one buzz or a short burst, pick 15, 30 or 60 minutes for vitals, or stop vitals from starting on their own. To stop a vitals reminder that's waiting, cancel it in Recent.</p>
+        <p>Focus and Watch settings can delay or silence reminders. Keep using your usual timers.</p>
+      </section>
+      <section><h2>Count a heart or breathing rate</h2>
+        <p>Open HR &amp; RR on iPhone, or the last page on Watch. Choose heartbeats or breaths and 10, 20, 30 or 60 seconds, then tap the circle. After a 3 second countdown, tap with each beat or breath until the time is up. The rate comes only from your taps. The app uses no sensors.</p>
+        <p>If your taps were uneven, count again. If there are too few taps, or they stop early, no rate is shown.</p>
+        <p>Finished counts stay in a list for 24 hours. On iPhone, tap All counts. On Watch, tap the list button under the counter. Each device keeps its own list, and counts don't say which patient they were for.</p>
+      </section>
+      <section><h2>Fix a time or delete a marker</h2>
+        <p>Open the marker in Timeline on iPhone, or in Recent on Watch. If you tapped late, change the event time and save it. The time you first tapped is kept too. Moving a BABY time also moves its reminders that haven't gone off yet.</p>
+        <p>You can also add a detail or delete the marker.</p>
+      </section>
+      <section><h2>A marker isn't on the iPhone yet</h2>
         <ol>
-          <li>Check <strong>Recent</strong> on Watch to confirm the marker was saved.</li>
-          <li>Bring the paired devices together and open NurseStamp on both. Transfers may be delayed while either device is unavailable.</li>
-          <li>In NurseStamp's <strong>Settings</strong> on iPhone, tap <strong>Try sending again</strong> or <strong>Check for updates</strong>.</li>
+          <li>Check Recent on the Watch to make sure it saved.</li>
+          <li>Bring the Watch and iPhone together and open NurseStamp on both.</li>
+          <li>In iPhone Settings, tap Sync now.</li>
         </ol>
-        <p>Keep both apps installed while troubleshooting. If a capture wasn't saved, use its save-again button under <strong>Not saved</strong> in <strong>Recent</strong>. Don't assume an unsaved marker is in the timeline.</p>
+        <p>Keep the app installed on both while you do this. If a marker shows as not saved in Recent, use the button there to save it again.</p>
       </section>
-      <section><h2>Review a shift or share a summary</h2>
-        <p>Open <strong>Shifts</strong> on iPhone to review your shifts. Use <strong>End Shift</strong> to end an active shift.</p>
-        <p>Use the share icon labeled <strong>Export shift summary</strong> in <strong>Timeline</strong>, or <strong>Export this shift</strong> in a shift. In <strong>Export</strong>, choose a shift and PDF, plain text, or CSV format. Review the preview before sharing.</p>
-        <p>Exports are snapshots. Markers still on an offline Watch won't be included until they transfer. Shared files don't update later. Choose an approved destination and check times before using them in the medical record.</p>
+      <section><h2>Share a shift summary</h2>
+        <p>Open Export from Timeline or from a shift. Choose the shift and PDF, text or CSV, and look over the preview before you share it. Markers that are still only on the Watch won't be in the file. Send it only where your workplace allows, and check times before you chart.</p>
       </section>
       <section><h2>Privacy and deletion</h2>
-        <p>There are no accounts, ads, analytics, patient fields, or free-text notes. Markers stay on the paired devices unless you choose to share a file. Read our <a href="privacy.html">Privacy Policy</a>.</p>
-        <p>You can delete markers and shifts in the app. In NurseStamp's <strong>Settings</strong> on iPhone, <strong>Delete all markers</strong> removes all shifts and markers currently on iPhone. Deletions transfer to Watch when it reconnects.</p>
-        <p>Markers that haven't yet transferred from an offline Watch may appear later and need separate deletion. Shared files must be deleted at their destinations.</p>
+        <p>Markers and counts stay on your iPhone and Watch unless you share a file. There are no accounts, ads or analytics. Read our <a href="privacy.html">Privacy Policy</a>.</p>
+        <p>You can delete one marker, a whole shift, or everything from iPhone Settings. The Watch catches up the next time the two connect. Files you've already shared have to be deleted where you sent them.</p>
       </section>
       <section><h2>Contact Howard</h2>
-        <p class="contact-line"><strong>Support:</strong> <a class="contact-token" href="mailto:howard.j.tseng+nursestamp@gmail.com?subject=NurseStamp">howard.j.tseng+nursestamp@gmail.com</a></p>
-        <p>Include your iPhone and Watch models, iOS and watchOS versions, NurseStamp version, and the steps that led to the problem.</p>
-        <p>Don't send patient information or real marker exports. Use synthetic examples for screenshots and testing.</p>
-        <p>NurseStamp is a personal time marker, not a medical record, monitoring service, or source of medical advice. Follow your workplace's policies and verify before charting. For urgent clinical needs, use your workplace's established procedures.</p>
+        <p>In NurseStamp on iPhone, open Settings and tap Send feedback. Type, or tap the microphone on the keyboard and talk. Add your name or email if you'd like a reply.</p>
+        <p>You can also email <a class="contact-token" href="mailto:howard.j.tseng+nursestamp@gmail.com?subject=NurseStamp">howard.j.tseng+nursestamp@gmail.com</a>. Say what you were doing, and which iPhone, Watch and NurseStamp version you have. Leave out anything about a patient, including in screenshots.</p>
+        <p>NurseStamp is a personal time marker, not a medical record or a medical device, and it gives no medical advice. Follow your workplace's rules on personal phones and watches.</p>
       </section>
     </article>
   </main>
